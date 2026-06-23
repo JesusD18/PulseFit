@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "SmartHabitsWatch",
-    "slug": "SmartHabitsWatch",
+    "name": "PulseFit",
+    "slug": "PulseFit",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "smarthabitswatch",
+    "scheme": "PulseFit",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
